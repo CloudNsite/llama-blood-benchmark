@@ -1,0 +1,2604 @@
+{
+ "3b-A": {
+  "verdict": "llama.cpp faster",
+  "median_ratio": 0.918039016329633,
+  "ratios": [
+   0.9170646737328234,
+   0.9178810443420332,
+   0.9209823956428322,
+   0.9190284264677626,
+   0.9165262176617527,
+   0.9181969883172327
+  ],
+  "measure": "tokens per second",
+  "block_values": {
+   "blood": [
+    62.45376448401519,
+    62.47608465509596,
+    62.501903591911415,
+    62.526154311775834,
+    62.420407397172035,
+    62.599261980817495
+   ],
+   "llama": [
+    68.10181034430555,
+    68.06555712225307,
+    67.86438469139901,
+    68.03506019078411,
+    68.10542480325262,
+    68.17628763468537
+   ]
+  },
+  "worst_first_text_ms": [
+   [
+    "run/3b-A-b0-blood",
+    215.8717920000015
+   ],
+   [
+    "run/3b-A-b0-llama",
+    133.01912500000412
+   ],
+   [
+    "run/3b-A-b1-blood",
+    217.7547080000295
+   ],
+   [
+    "run/3b-A-b1-llama",
+    131.64562500014654
+   ],
+   [
+    "run/3b-A-b2-blood",
+    215.76725000022634
+   ],
+   [
+    "run/3b-A-b2-llama",
+    132.60991699962688
+   ],
+   [
+    "run/3b-A-b3-blood",
+    215.0763750000806
+   ],
+   [
+    "run/3b-A-b3-llama",
+    132.2964169999068
+   ],
+   [
+    "run/3b-A-b4-blood",
+    216.44225000000006
+   ],
+   [
+    "run/3b-A-b4-llama",
+    131.98791700051515
+   ],
+   [
+    "run/3b-A-b5-blood",
+    215.66520799933642
+   ],
+   [
+    "run/3b-A-b5-llama",
+    132.2042079991661
+   ]
+  ],
+  "cache_check": {
+   "run/3b-A-b0-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     4317,
+     216,
+     201,
+     201
+    ]
+   },
+   "run/3b-A-b0-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     3538,
+     133,
+     131,
+     130
+    ]
+   },
+   "run/3b-A-b1-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     4332,
+     218,
+     199,
+     199
+    ]
+   },
+   "run/3b-A-b1-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     3538,
+     132,
+     130,
+     131
+    ]
+   },
+   "run/3b-A-b2-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     4337,
+     216,
+     199,
+     199
+    ]
+   },
+   "run/3b-A-b2-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     3544,
+     132,
+     131,
+     133
+    ]
+   },
+   "run/3b-A-b3-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     4291,
+     215,
+     198,
+     198
+    ]
+   },
+   "run/3b-A-b3-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     3535,
+     131,
+     132,
+     132
+    ]
+   },
+   "run/3b-A-b4-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     4335,
+     216,
+     201,
+     198
+    ]
+   },
+   "run/3b-A-b4-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     3546,
+     131,
+     132,
+     131
+    ]
+   },
+   "run/3b-A-b5-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     4316,
+     216,
+     199,
+     200
+    ]
+   },
+   "run/3b-A-b5-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     3539,
+     130,
+     132,
+     131
+    ]
+   }
+  },
+  "replaced_blocks": {},
+  "why_no_claim": [],
+  "replies_to_read_first": []
+ },
+ "3b-B": {
+  "verdict": "llama.blood faster",
+  "median_ratio": 1.5071180456736508,
+  "ratios": [
+   1.5014490946335546,
+   1.506973197409899,
+   1.5072628939374029,
+   1.5209280753701688,
+   1.5040320549354351,
+   1.510907788348236
+  ],
+  "measure": "tokens per second",
+  "block_values": {
+   "blood": [
+    281.87406933574556,
+    282.1626208030311,
+    282.01891856548474,
+    283.73113978777957,
+    281.6267364031734,
+    282.559744809796
+   ],
+   "llama": [
+    187.73468267636477,
+    187.23798226006699,
+    187.1066551826075,
+    186.55131980433993,
+    187.2478285811954,
+    187.01322939019175
+   ]
+  },
+  "worst_first_text_ms": [
+   [
+    "run/3b-B-b0-blood",
+    1297.4499580000015
+   ],
+   [
+    "run/3b-B-b0-llama",
+    938.6498339999889
+   ],
+   [
+    "run/3b-B-b1-blood",
+    1306.987666999703
+   ],
+   [
+    "run/3b-B-b1-llama",
+    935.3940000000875
+   ],
+   [
+    "run/3b-B-b2-blood",
+    1296.6392080002151
+   ],
+   [
+    "run/3b-B-b2-llama",
+    937.00916600028
+   ],
+   [
+    "run/3b-B-b3-blood",
+    1289.9834160002683
+   ],
+   [
+    "run/3b-B-b3-llama",
+    926.3050000004114
+   ],
+   [
+    "run/3b-B-b4-blood",
+    1295.5086249994565
+   ],
+   [
+    "run/3b-B-b4-llama",
+    929.841375000251
+   ],
+   [
+    "run/3b-B-b5-blood",
+    1305.2527079998981
+   ],
+   [
+    "run/3b-B-b5-llama",
+    935.9905829996933
+   ]
+  ],
+  "cache_check": {
+   "run/3b-B-b0-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     5425,
+     1275,
+     1279,
+     1279
+    ]
+   },
+   "run/3b-B-b0-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     23045,
+     936,
+     902,
+     905
+    ]
+   },
+   "run/3b-B-b1-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     5411,
+     1274,
+     1307,
+     1275
+    ]
+   },
+   "run/3b-B-b1-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     16061,
+     935,
+     900,
+     902
+    ]
+   },
+   "run/3b-B-b2-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     5443,
+     1275,
+     1275,
+     1275
+    ]
+   },
+   "run/3b-B-b2-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     18436,
+     935,
+     903,
+     905
+    ]
+   },
+   "run/3b-B-b3-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     5423,
+     1266,
+     1272,
+     1265
+    ]
+   },
+   "run/3b-B-b3-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     25373,
+     926,
+     891,
+     890
+    ]
+   },
+   "run/3b-B-b4-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     5435,
+     1277,
+     1277,
+     1276
+    ]
+   },
+   "run/3b-B-b4-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     18435,
+     929,
+     904,
+     904
+    ]
+   },
+   "run/3b-B-b5-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     5421,
+     1266,
+     1273,
+     1276
+    ]
+   },
+   "run/3b-B-b5-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     11449,
+     935,
+     898,
+     899
+    ]
+   }
+  },
+  "replaced_blocks": {},
+  "why_no_claim": [],
+  "replies_to_read_first": [
+   [
+    "run/3b-B-b0-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b0-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b0-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-B-b0-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b0-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b0-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b0-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b0-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b0-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b0-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b0-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b1-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b1-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b1-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-B-b1-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b1-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b1-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b1-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b1-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b1-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b1-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b1-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b2-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b2-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b2-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-B-b2-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b2-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b2-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b2-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b2-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b2-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b2-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b2-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b3-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b3-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b3-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-B-b3-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b3-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b3-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b3-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b3-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b3-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b3-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b3-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b4-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b4-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b4-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-B-b4-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b4-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b4-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b4-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b4-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b4-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b4-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b4-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b5-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b5-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b5-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-B-b5-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b5-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b5-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-B-b5-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-B-b5-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-B-b5-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-B-b5-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-B-b5-llama",
+    "round02",
+    5
+   ]
+  ]
+ },
+ "3b-C": {
+  "verdict": "llama.blood faster",
+  "median_ratio": 1.4369000634944415,
+  "ratios": [
+   1.436420970363926,
+   1.4373791566249572,
+   1.4403625095977395,
+   1.4308182058713363,
+   1.4399064974239901,
+   1.4305639292149352
+  ],
+  "measure": "tokens per second",
+  "block_values": {
+   "blood": [
+    295.8047861734409,
+    295.891028284682,
+    296.2242259535257,
+    294.5942017913151,
+    296.5288460407793,
+    294.1255283236726
+   ],
+   "llama": [
+    205.93182101657635,
+    205.85454222075262,
+    205.6594947311246,
+    205.89212562606008,
+    205.93618166962432,
+    205.60110758914686
+   ]
+  },
+  "worst_first_text_ms": [
+   [
+    "run/3b-C-b0-blood",
+    2463.3594580000135
+   ],
+   [
+    "run/3b-C-b0-llama",
+    1844.3177919999698
+   ],
+   [
+    "run/3b-C-b1-blood",
+    2488.9757500000087
+   ],
+   [
+    "run/3b-C-b1-llama",
+    1845.9562500001994
+   ],
+   [
+    "run/3b-C-b2-blood",
+    2458.021624999674
+   ],
+   [
+    "run/3b-C-b2-llama",
+    1844.3919579999601
+   ],
+   [
+    "run/3b-C-b3-blood",
+    2491.3470830001643
+   ],
+   [
+    "run/3b-C-b3-llama",
+    1841.857125000388
+   ],
+   [
+    "run/3b-C-b4-blood",
+    2524.820207999255
+   ],
+   [
+    "run/3b-C-b4-llama",
+    1843.2999579999887
+   ],
+   [
+    "run/3b-C-b5-blood",
+    2528.1849160001
+   ],
+   [
+    "run/3b-C-b5-llama",
+    1850.3616660000262
+   ]
+  ],
+  "cache_check": {
+   "run/3b-C-b0-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     6595,
+     2426,
+     2428,
+     2425
+    ]
+   },
+   "run/3b-C-b0-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     9078,
+     1840,
+     1810,
+     1819
+    ]
+   },
+   "run/3b-C-b1-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     6589,
+     2415,
+     2423,
+     2424
+    ]
+   },
+   "run/3b-C-b1-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     4468,
+     1844,
+     1824,
+     1816
+    ]
+   },
+   "run/3b-C-b2-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     6607,
+     2423,
+     2423,
+     2420
+    ]
+   },
+   "run/3b-C-b2-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     22985,
+     1842,
+     1806,
+     1818
+    ]
+   },
+   "run/3b-C-b3-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     6597,
+     2425,
+     2428,
+     2427
+    ]
+   },
+   "run/3b-C-b3-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     9035,
+     1840,
+     1816,
+     1819
+    ]
+   },
+   "run/3b-C-b4-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     6590,
+     2427,
+     2428,
+     2428
+    ]
+   },
+   "run/3b-C-b4-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     9027,
+     1842,
+     1811,
+     1816
+    ]
+   },
+   "run/3b-C-b5-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     6618,
+     2432,
+     2426,
+     2490
+    ]
+   },
+   "run/3b-C-b5-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     4478,
+     1848,
+     1827,
+     1820
+    ]
+   }
+  },
+  "replaced_blocks": {},
+  "why_no_claim": [],
+  "replies_to_read_first": [
+   [
+    "run/3b-C-b0-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b0-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b0-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b0-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-C-b0-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b0-blood",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b0-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b0-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b0-blood",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b0-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b0-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b0-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b0-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b0-llama",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b0-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b0-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b0-llama",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b1-blood",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b1-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b1-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b1-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b1-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b1-llama",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b1-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b1-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b1-llama",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b2-blood",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b2-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b2-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b2-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b2-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b2-llama",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b2-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b2-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b2-llama",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b3-blood",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b3-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b3-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b3-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b3-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b3-llama",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b3-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b3-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b3-llama",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b4-blood",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b4-llama",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round01",
+    1
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b5-blood",
+    "round02",
+    11
+   ],
+   [
+    "run/3b-C-b5-llama",
+    "round00",
+    1
+   ],
+   [
+    "run/3b-C-b5-llama",
+    "round00",
+    5
+   ],
+   [
+    "run/3b-C-b5-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/3b-C-b5-llama",
+    "round01",
+    5
+   ],
+   [
+    "run/3b-C-b5-llama",
+    "round01",
+    11
+   ],
+   [
+    "run/3b-C-b5-llama",
+    "round02",
+    1
+   ],
+   [
+    "run/3b-C-b5-llama",
+    "round02",
+    5
+   ],
+   [
+    "run/3b-C-b5-llama",
+    "round02",
+    11
+   ]
+  ]
+ },
+ "8b-A": {
+  "verdict": "llama.cpp faster",
+  "median_ratio": 0.8922028640110603,
+  "ratios": [
+   0.8909805104617514,
+   0.8928045307398317,
+   0.8921797375918593,
+   0.8917026952663247,
+   0.8929645316738933,
+   0.8922259904302613
+  ],
+  "measure": "tokens per second",
+  "block_values": {
+   "blood": [
+    30.854754437434504,
+    30.851200592247014,
+    30.861041752709767,
+    30.878767190810684,
+    30.90716264546105,
+    30.83276405131541
+   ],
+   "llama": [
+    34.6301115177525,
+    34.555380858878316,
+    34.59061044807947,
+    34.62899389531185,
+    34.61185920511814,
+    34.55712384756559
+   ]
+  },
+  "worst_first_text_ms": [
+   [
+    "run/8b-A-b0-blood",
+    473.708208000005
+   ],
+   [
+    "run/8b-A-b0-llama",
+    286.1622919999718
+   ],
+   [
+    "run/8b-A-b1-blood",
+    474.05954100008785
+   ],
+   [
+    "run/8b-A-b1-llama",
+    286.41449999986435
+   ],
+   [
+    "run/8b-A-b2-blood",
+    473.43629099987083
+   ],
+   [
+    "run/8b-A-b2-llama",
+    285.61116599985326
+   ],
+   [
+    "run/8b-A-b3-blood",
+    475.5781250000837
+   ],
+   [
+    "run/8b-A-b3-llama",
+    285.87724999988495
+   ],
+   [
+    "run/8b-A-b4-blood",
+    473.56704200046806
+   ],
+   [
+    "run/8b-A-b4-llama",
+    286.6432500004521
+   ],
+   [
+    "run/8b-A-b5-blood",
+    474.7226250001404
+   ],
+   [
+    "run/8b-A-b5-llama",
+    286.29841600013606
+   ]
+  ],
+  "cache_check": {
+   "run/8b-A-b0-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     10599,
+     474,
+     454,
+     454
+    ]
+   },
+   "run/8b-A-b0-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     8047,
+     285,
+     284,
+     286
+    ]
+   },
+   "run/8b-A-b1-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     9949,
+     474,
+     456,
+     456
+    ]
+   },
+   "run/8b-A-b1-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     8059,
+     283,
+     286,
+     286
+    ]
+   },
+   "run/8b-A-b2-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     9925,
+     473,
+     455,
+     454
+    ]
+   },
+   "run/8b-A-b2-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     8041,
+     286,
+     285,
+     285
+    ]
+   },
+   "run/8b-A-b3-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     9919,
+     476,
+     454,
+     456
+    ]
+   },
+   "run/8b-A-b3-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     8034,
+     286,
+     285,
+     286
+    ]
+   },
+   "run/8b-A-b4-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     9934,
+     474,
+     457,
+     456
+    ]
+   },
+   "run/8b-A-b4-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     8055,
+     287,
+     284,
+     285
+    ]
+   },
+   "run/8b-A-b5-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     9923,
+     475,
+     455,
+     454
+    ]
+   },
+   "run/8b-A-b5-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     8055,
+     286,
+     285,
+     286
+    ]
+   }
+  },
+  "replaced_blocks": {},
+  "why_no_claim": [],
+  "replies_to_read_first": []
+ },
+ "8b-B": {
+  "verdict": "llama.blood faster",
+  "median_ratio": 1.2880781987086496,
+  "ratios": [
+   1.281116841670045,
+   1.2838334192110799,
+   1.2987885234874,
+   1.2864773253342452,
+   1.2896790720830538,
+   1.2903711202394046
+  ],
+  "measure": "tokens per second",
+  "block_values": {
+   "blood": [
+    140.28002416768416,
+    140.3773029701412,
+    141.6872201344483,
+    140.42067854932637,
+    140.53163477547542,
+    140.70254436128369
+   ],
+   "llama": [
+    109.49822811229085,
+    109.34230319101954,
+    109.09183255946968,
+    109.15130471719979,
+    108.96636056014512,
+    109.04036997912578
+   ]
+  },
+  "worst_first_text_ms": [
+   [
+    "run/8b-B-b0-blood",
+    2635.631834000037
+   ],
+   [
+    "run/8b-B-b0-llama",
+    1784.7238330000437
+   ],
+   [
+    "run/8b-B-b1-blood",
+    2615.7317090001015
+   ],
+   [
+    "run/8b-B-b1-llama",
+    1783.1853749999027
+   ],
+   [
+    "run/8b-B-b2-blood",
+    2583.3758750000015
+   ],
+   [
+    "run/8b-B-b2-llama",
+    1813.202709000052
+   ],
+   [
+    "run/8b-B-b3-blood",
+    2634.801334000258
+   ],
+   [
+    "run/8b-B-b3-llama",
+    1810.7682499994553
+   ],
+   [
+    "run/8b-B-b4-blood",
+    2606.7267919997903
+   ],
+   [
+    "run/8b-B-b4-llama",
+    1820.9766670006502
+   ],
+   [
+    "run/8b-B-b5-blood",
+    2601.91020900038
+   ],
+   [
+    "run/8b-B-b5-llama",
+    1826.6133340002852
+   ]
+  ],
+  "cache_check": {
+   "run/8b-B-b0-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12208,
+     2570,
+     2636,
+     2570
+    ]
+   },
+   "run/8b-B-b0-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     41762,
+     1785,
+     1705,
+     1721
+    ]
+   },
+   "run/8b-B-b1-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12206,
+     2568,
+     2567,
+     2579
+    ]
+   },
+   "run/8b-B-b1-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     20708,
+     1782,
+     1720,
+     1721
+    ]
+   },
+   "run/8b-B-b2-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12194,
+     2548,
+     2547,
+     2550
+    ]
+   },
+   "run/8b-B-b2-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     52168,
+     1812,
+     1747,
+     1745
+    ]
+   },
+   "run/8b-B-b3-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12207,
+     2568,
+     2635,
+     2571
+    ]
+   },
+   "run/8b-B-b3-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     65095,
+     1811,
+     1738,
+     1745
+    ]
+   },
+   "run/8b-B-b4-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12225,
+     2571,
+     2565,
+     2569
+    ]
+   },
+   "run/8b-B-b4-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     10266,
+     1820,
+     1748,
+     1759
+    ]
+   },
+   "run/8b-B-b5-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12226,
+     2565,
+     2563,
+     2563
+    ]
+   },
+   "run/8b-B-b5-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     20708,
+     1825,
+     1748,
+     1762
+    ]
+   }
+  },
+  "replaced_blocks": {},
+  "why_no_claim": [],
+  "replies_to_read_first": []
+ },
+ "8b-C": {
+  "verdict": "llama.blood faster",
+  "median_ratio": 1.1474927311985617,
+  "ratios": [
+   1.2083665367437577,
+   1.1479627895555882,
+   1.0681327392561255,
+   1.139046875032006,
+   1.1522514869304512,
+   1.1470226728415351
+  ],
+  "measure": "tokens per second",
+  "block_values": {
+   "blood": [
+    140.91207224837817,
+    141.3212514014078,
+    131.9733119068157,
+    140.37355530466075,
+    141.1337259108971,
+    141.30047782591038
+   ],
+   "llama": [
+    116.61368298736622,
+    123.10612564028982,
+    123.5551603808392,
+    123.23773356624714,
+    122.48517577258357,
+    123.18891437068523
+   ]
+  },
+  "worst_first_text_ms": [
+   [
+    "run/8b-C-b0-blood",
+    5252.813625000016
+   ],
+   [
+    "run/8b-C-b0-llama",
+    3814.51983300002
+   ],
+   [
+    "run/8b-C-b1-blood",
+    5175.719084000093
+   ],
+   [
+    "run/8b-C-b1-llama",
+    3546.194875000083
+   ],
+   [
+    "run/8b-C-b2-blood",
+    5954.374875000212
+   ],
+   [
+    "run/8b-C-b2-llama",
+    3563.4581250001247
+   ],
+   [
+    "run/8b-C-b3-blood",
+    5252.519457999824
+   ],
+   [
+    "run/8b-C-b3-llama",
+    3549.0163750000647
+   ],
+   [
+    "run/8b-C-b4-blood",
+    5319.474875000196
+   ],
+   [
+    "run/8b-C-b4-llama",
+    3557.201999999961
+   ],
+   [
+    "run/8b-C-b5-blood",
+    5181.533875000241
+   ],
+   [
+    "run/8b-C-b5-llama",
+    3580.084166999768
+   ]
+  ],
+  "cache_check": {
+   "run/8b-C-b0-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     14796,
+     5103,
+     5113,
+     5120
+    ]
+   },
+   "run/8b-C-b0-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     36395,
+     3764,
+     3732,
+     3813
+    ]
+   },
+   "run/8b-C-b1-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     14788,
+     5098,
+     5091,
+     5102
+    ]
+   },
+   "run/8b-C-b1-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     20562,
+     3545,
+     3440,
+     3456
+    ]
+   },
+   "run/8b-C-b2-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     16114,
+     5715,
+     5479,
+     5156
+    ]
+   },
+   "run/8b-C-b2-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     83586,
+     3563,
+     3457,
+     3478
+    ]
+   },
+   "run/8b-C-b3-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     14772,
+     5236,
+     5095,
+     5106
+    ]
+   },
+   "run/8b-C-b3-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     67754,
+     3546,
+     3443,
+     3463
+    ]
+   },
+   "run/8b-C-b4-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     14801,
+     5097,
+     5104,
+     5107
+    ]
+   },
+   "run/8b-C-b4-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     20560,
+     3553,
+     3455,
+     3467
+    ]
+   },
+   "run/8b-C-b5-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     14792,
+     5103,
+     5106,
+     5109
+    ]
+   },
+   "run/8b-C-b5-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     109853,
+     3580,
+     3476,
+     3489
+    ]
+   }
+  },
+  "replaced_blocks": {},
+  "why_no_claim": [],
+  "replies_to_read_first": [
+   [
+    "run/8b-C-b0-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b0-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b1-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b1-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b2-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b2-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b3-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b3-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b4-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b4-llama",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b5-blood",
+    "round00",
+    11
+   ],
+   [
+    "run/8b-C-b5-llama",
+    "round00",
+    11
+   ]
+  ]
+ },
+ "8b-D": {
+  "verdict": "llama.cpp faster to first text",
+  "median_ratio": 0.14707464859544245,
+  "ratios": [
+   0.1461867071272151,
+   0.12842239008267944,
+   0.14796259006366982,
+   0.1559154483734495,
+   0.15479040197757576,
+   0.12201930605983433
+  ],
+  "measure": "median ms to first text",
+  "block_values": {
+   "blood": [
+    5642.125229499981,
+    5636.616562999961,
+    5591.116813000099,
+    5633.5672710001745,
+    5627.367645999584,
+    5630.223791499702
+   ],
+   "llama": [
+    824.8037084999851,
+    723.8677710000729,
+    827.2761250000258,
+    878.3601669999825,
+    871.06249999988,
+    686.996000000363
+   ]
+  },
+  "worst_first_text_ms": [
+   [
+    "run/8b-D-b0-blood",
+    6515.278792000004
+   ],
+   [
+    "run/8b-D-b0-llama",
+    1142.4862500000472
+   ],
+   [
+    "run/8b-D-b1-blood",
+    6514.270125000166
+   ],
+   [
+    "run/8b-D-b1-llama",
+    1081.7118749998826
+   ],
+   [
+    "run/8b-D-b2-blood",
+    6475.397457999861
+   ],
+   [
+    "run/8b-D-b2-llama",
+    1130.3283329998521
+   ],
+   [
+    "run/8b-D-b3-blood",
+    6511.639792000096
+   ],
+   [
+    "run/8b-D-b3-llama",
+    1285.030375000133
+   ],
+   [
+    "run/8b-D-b4-blood",
+    6505.940500000179
+   ],
+   [
+    "run/8b-D-b4-llama",
+    1270.6600419996903
+   ],
+   [
+    "run/8b-D-b5-blood",
+    6508.767541999987
+   ],
+   [
+    "run/8b-D-b5-llama",
+    997.7469160003238
+   ]
+  ],
+  "cache_check": {
+   "run/8b-D-b0-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12220,
+     498,
+     497,
+     500
+    ]
+   },
+   "run/8b-D-b0-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     41722,
+     474,
+     476,
+     482
+    ]
+   },
+   "run/8b-D-b1-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12191,
+     499,
+     499,
+     499
+    ]
+   },
+   "run/8b-D-b1-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     52266,
+     476,
+     474,
+     486
+    ]
+   },
+   "run/8b-D-b2-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12162,
+     495,
+     493,
+     496
+    ]
+   },
+   "run/8b-D-b2-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     10266,
+     473,
+     474,
+     486
+    ]
+   },
+   "run/8b-D-b3-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12204,
+     500,
+     498,
+     499
+    ]
+   },
+   "run/8b-D-b3-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     52272,
+     477,
+     479,
+     485
+    ]
+   },
+   "run/8b-D-b4-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12243,
+     499,
+     498,
+     500
+    ]
+   },
+   "run/8b-D-b4-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     36384,
+     479,
+     477,
+     484
+    ]
+   },
+   "run/8b-D-b5-blood": {
+    "cached": [
+     0,
+     0,
+     0
+    ],
+    "agent0_first_ms": [
+     12233,
+     499,
+     499,
+     499
+    ]
+   },
+   "run/8b-D-b5-llama": {
+    "cached": [
+     3107,
+     3109,
+     3109
+    ],
+    "agent0_first_ms": [
+     10266,
+     479,
+     474,
+     483
+    ]
+   }
+  },
+  "replaced_blocks": {},
+  "why_no_claim": [],
+  "replies_to_read_first": []
+ }
+}

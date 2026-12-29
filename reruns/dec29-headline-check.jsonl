@@ -1,0 +1,16 @@
+{"arm": "blood", "round": 0, "loaded": false, "first": [11.93, 12.07], "finish": [16.376, 16.515], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "blood", "round": 1, "loaded": true, "first": [2.61, 2.74], "finish": [7.052, 7.193], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "blood", "round": 2, "loaded": true, "first": [2.61, 2.75], "finish": [7.06, 7.201], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "blood", "round": 3, "loaded": true, "first": [2.61, 2.71], "finish": [7.057, 7.163], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "separate", "round": 0, "loaded": false, "first": [10.0, 63.32], "finish": [69.942, 70.428], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "separate", "round": 1, "loaded": true, "first": [1.17, 1.97], "finish": [9.153, 9.198], "by2": 8, "by7": 0, "problems": [], "other": []}
+{"arm": "separate", "round": 2, "loaded": true, "first": [1.16, 1.88], "finish": [9.055, 9.102], "by2": 8, "by7": 0, "problems": [], "other": []}
+{"arm": "separate", "round": 3, "loaded": true, "first": [1.12, 1.83], "finish": [9.005, 9.051], "by2": 8, "by7": 0, "problems": [], "other": []}
+{"arm": "shared", "round": 0, "loaded": false, "first": [7.84, 9.31], "finish": [18.062, 18.13], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "shared", "round": 1, "loaded": true, "first": [1.11, 1.81], "finish": [10.56, 10.611], "by2": 8, "by7": 0, "problems": [], "other": []}
+{"arm": "shared", "round": 2, "loaded": true, "first": [1.02, 1.71], "finish": [10.463, 10.514], "by2": 8, "by7": 0, "problems": [], "other": []}
+{"arm": "shared", "round": 3, "loaded": true, "first": [1.1, 1.8], "finish": [10.549, 10.599], "by2": 8, "by7": 0, "problems": [], "other": []}
+{"arm": "blood-2", "round": 0, "loaded": false, "first": [11.94, 12.08], "finish": [16.373, 16.512], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "blood-2", "round": 1, "loaded": true, "first": [2.61, 2.74], "finish": [7.037, 7.176], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "blood-2", "round": 2, "loaded": true, "first": [2.61, 2.75], "finish": [7.056, 7.195], "by2": 0, "by7": 0, "problems": [], "other": []}
+{"arm": "blood-2", "round": 3, "loaded": true, "first": [2.62, 2.73], "finish": [7.076, 7.18], "by2": 0, "by7": 0, "problems": [], "other": []}

@@ -1,0 +1,20 @@
+diff --git a/server/engine.blood b/server/engine.blood
+index 3d1af11..19ba2b2 100644
+--- a/server/engine.blood
++++ b/server/engine.blood
+@@ -249,6 +249,7 @@ priv fn Engine.compute(mut en: Engine) needs { bcpp.GpuSys, std.sys.Fs, std.sys.
+     let have = en.gr.prefix_len.to_u64()
+     if have < en.shared.len() {
+         let to = std.num.min(en.shared.len(), have + bcpp.PREFILL_CHUNK.to_u64())
++        std.sys.Stdio.eprintln("proof: shared prompt read, tokens $have to $to of ${en.shared.len()}")
+         en.gr.prefill(en.shared.view_of()[have..to])?
+         return
+     }
+@@ -260,6 +261,7 @@ priv fn Engine.compute(mut en: Engine) needs { bcpp.GpuSys, std.sys.Fs, std.sys.
+     let f = Feed { tok: Vec.filled(rows, 0u32), pos: Vec.filled(rows, base.to_u32()), tail: Vec.filled(rows, 1u32) }
+     for g in en.gens {
+         if g.phase != Phase.Running { continue }
++        if g.fed == 0 { std.sys.Stdio.eprintln("proof: request ${g.id} row ${g.slot} uses $base shared tokens, prompt ${g.prompt.len()}") }
+         let at = base + g.fed.to_u64()
+         f.tok[g.slot] = if at < g.prompt.len() { g.prompt[at] } else { g.last }
+         f.pos[g.slot] = at.to_u32()
